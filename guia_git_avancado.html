@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Git Avançado</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Páginas do Eugênio Pereira da Silva</h1>
+</header>
+
+<aside class="menu">
+    <h2>📚 Navegação</h2>
+    <ul class="dropdown-menu">
+
+
+<li>
+            <a href="index.html">🏠 Página Inicial</a>
+        </li>
+
+
+        <li class="dropdown">
+            <span>🌐 Desenvolvimento Web ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_html.html">📄 HTML</a></li>
+                <li><a href="guia_css.html">🎨 CSS</a></li>
+                <li><a href="guia_javascrypt.html">⚡ JavaScript</a></li>
+                <li><a href="guia_programacao_web.html">🌍 Programação Web</a></li>
+                <li><a href="guia_gitHub.html">🐙 GitHub</a></li>
+                <li><a href="guia_git_avancado.html">🧠 Git Avançado</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <span>💻 Programação ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_logica.html">🧩 Lógica de Programação</a></li>
+                <li><a href="guia_banco_de_dados.html">🗄️ Banco de Dados</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <span>🖥️ Infraestrutura ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_hardware.html">🔧 Hardware</a></li>
+                <li><a href="guia_redes.html">🌐 Redes</a></li>
+                <li><a href="sistemas_operacionais.html">🪟 Sistemas Operacionais</a></li>
+                <li><a href="guia_seguranca.html">🔐 Segurança da Informação</a></li>
+            </ul>
+        </li>
+
+        
+
+    </ul>
+</aside>
+
+<main>
+<section class="conteudo">
+
+<h2>Guia de Git Avançado (Didático para Iniciantes)</h2>
+
+<p>
+    Este guia foi criado para quem já conhece o básico do Git, mas quer aprender a trabalhar como um profissional:
+    resolvendo conflitos, usando rebase, organizando histórico, criando fluxos de trabalho e entendendo como o Git funciona por dentro.
+</p>
+
+<hr>
+
+<h2>1. Entendendo o que é “Histórico” no Git</h2>
+
+<p>
+    O Git registra tudo o que acontece no repositório como uma sequência de <strong>commits</strong>.
+    Cada commit é como uma “foto” do projeto naquele momento.
+</p>
+
+<p>
+    No Git avançado, você aprende a:
+</p>
+
+<ul>
+    <li>editar commits antigos</li>
+    <li>apagar commits</li>
+    <li>mover commits</li>
+    <li>reescrever o histórico inteiro</li>
+</ul>
+
+<p>
+    Isso parece assustador, mas você vai ver que é simples quando explicado passo a passo.
+</p>
+
+<hr>
+
+<h2>2. Branching Avançado</h2>
+
+<h3>🔹 O que são branches?</h3>
+<p>
+    Branches são “linhas de desenvolvimento”.  
+    No avançado, você aprende a trabalhar com várias ao mesmo tempo.
+</p>
+
+<h3>🔹 Tipos de branches em projetos profissionais</h3>
+
+<ul>
+    <li><strong>main</strong> — versão estável</li>
+    <li><strong>develop</strong> — versão em desenvolvimento</li>
+    <li><strong>feature/xxx</strong> — novas funcionalidades</li>
+    <li><strong>hotfix/xxx</strong> — correções urgentes</li>
+    <li><strong>release/xxx</strong> — preparação para lançamento</li>
+</ul>
+
+<h3>🔹 Criando branches profissionais</h3>
+<pre>
+git checkout -b feature/login
+</pre>
+
+<hr>
+
+<h2>3. Git Flow (Fluxo Profissional)</h2>
+
+<p>
+    Git Flow é um modelo de organização usado em empresas.
+</p>
+
+<h3>🔹 Fluxo básico</h3>
+
+<ul>
+    <li>main → versão estável</li>
+    <li>develop → versão em desenvolvimento</li>
+    <li>feature → novas funcionalidades</li>
+    <li>release → preparação para lançamento</li>
+    <li>hotfix → correções urgentes</li>
+</ul>
+
+<p>
+    Ele ajuda equipes grandes a trabalharem sem bagunça.
+</p>
+
+<hr>
+
+<h2>4. Resolução de Conflitos (Explicado de Forma Simples)</h2>
+
+<p>
+    Conflitos acontecem quando duas pessoas alteram a mesma parte do arquivo.
+</p>
+
+<h3>🔹 Como identificar um conflito</h3>
+<pre>
+<<<<<<< HEAD
+código da sua versão
+=======
+código da outra pessoa
+>>>>>>> branch-remota
+</pre>
+
+<h3>🔹 Como resolver</h3>
+
+<ol>
+    <li>Escolher qual código fica (ou juntar os dois)</li>
+    <li>Apagar os marcadores &lt;&lt;&lt;&lt;&lt;&lt;&lt;</li>
+    <li>Salvar o arquivo</li>
+    <li>Fazer commit</li>
+</ol>
+
+<hr>
+
+<h2>5. Rebase (Explicação Didática)</h2>
+
+<p>
+    Rebase é como “pegar commits e reorganizar a linha do tempo”.
+</p>
+
+<h3>🔹 Quando usar rebase?</h3>
+
+<ul>
+    <li>Para deixar o histórico limpo</li>
+    <li>Para atualizar sua branch com a main</li>
+</ul>
+
+<h3>🔹 Exemplo simples</h3>
+<pre>
+git checkout minha-branch
+git rebase main
+</pre>
+
+<p>
+    Isso “reposiciona” seus commits como se tivessem sido feitos depois da main.
+</p>
+
+<h3>🔹 Rebase interativo (editar commits antigos)</h3>
+<pre>
+git rebase -i HEAD~5
+</pre>
+
+<p>
+    Isso permite:
+</p>
+
+<ul>
+    <li>editar mensagens</li>
+    <li>juntar commits</li>
+    <li>apagar commits</li>
+</ul>
+
+<hr>
+
+<h2>6. Cherry-pick</h2>
+
+<p>
+    Cherry-pick significa “pegar um commit específico e aplicar em outra branch”.
+</p>
+
+<pre>
+git cherry-pick abc123
+</pre>
+
+<p>
+    Muito útil quando você quer mover apenas uma mudança, e não a branch inteira.
+</p>
+
+<hr>
+
+<h2>7. Reset, Restore e Revert (Desfazendo Erros)</h2>
+
+<h3>🔹 git reset</h3>
+<p>
+    Desfaz commits.  
+    Pode apagar histórico — use com cuidado.
+</p>
+
+<ul>
+    <li><strong>soft</strong> → mantém arquivos</li>
+    <li><strong>mixed</strong> → mantém alterações, mas tira do stage</li>
+    <li><strong>hard</strong> → apaga tudo</li>
+</ul>
+
+<h3>🔹 git revert</h3>
+<p>
+    Cria um commit que desfaz outro commit.  
+    É seguro e recomendado em equipes.
+</p>
+
+<h3>🔹 git restore</h3>
+<p>
+    Desfaz alterações em arquivos antes do commit.
+</p>
+
+<hr>
+
+<h2>8. Stash (Guardar Alterações Temporariamente)</h2>
+
+<p>
+    O stash guarda suas alterações sem precisar fazer commit.
+</p>
+
+<pre>
+git stash
+git stash pop
+</pre>
+
+<hr>
+
+<h2>9. Trabalhando com Forks e Remotes</h2>
+
+<h3>🔹 Adicionar um remote extra</h3>
+<pre>
+git remote add upstream URL
+</pre>
+
+<h3>🔹 Atualizar seu fork</h3>
+<pre>
+git fetch upstream
+git merge upstream/main
+</pre>
+
+<hr>
+
+<h2>10. GitHub Avançado</h2>
+
+<h3>🔹 Pull Requests profissionais</h3>
+<ul>
+    <li>Descrição clara</li>
+    <li>Prints ou vídeos</li>
+    <li>Commits organizados</li>
+</ul>
+
+<h3>🔹 Issues</h3>
+<p>Usadas para organizar tarefas e bugs.</p>
+
+<h3>🔹 Projects</h3>
+<p>Quadros estilo Kanban.</p>
+
+<h3>🔹 Actions (introdução)</h3>
+<p>Automatizam testes, builds e deploys.</p>
+
+<hr>
+
+<h2>11. Versionamento Semântico (SemVer)</h2>
+
+<p>
+    Usado para numerar versões de forma profissional.
+</p>
+
+<pre>
+MAJOR.MINOR.PATCH
+1.4.2
+</pre>
+
+<ul>
+    <li>MAJOR → mudanças grandes</li>
+    <li>MINOR → novas funções</li>
+    <li>PATCH → correções</li>
+</ul>
+
+<hr>
+
+<h2>12. Git Internals (Como o Git funciona por dentro)</h2>
+
+<p>
+    O Git armazena tudo como objetos:
+</p>
+
+<ul>
+    <li><strong>blob</strong> → arquivos</li>
+    <li><strong>tree</strong> → pastas</li>
+    <li><strong>commit</strong> → histórico</li>
+    <li><strong>tag</strong> → marcações</li>
+</ul>
+
+<p>
+    Cada objeto tem um hash SHA-1 que o identifica.
+</p>
+
+<hr>
+
+<h2>13. Recuperação de Erros (Git Rescue)</h2>
+
+<h3>🔹 Recuperar commits apagados</h3>
+<pre>
+git reflog
+</pre>
+
+<h3>🔹 Recuperar arquivos deletados</h3>
+<pre>
+git checkout HEAD nome-do-arquivo
+</pre>
+
+<h3>🔹 Desfazer merge errado</h3>
+<pre>
+git reset --hard HEAD~1
+</pre>
+
+<hr>
+
+<p class="frase-final">
+    🔥 Agora você domina Git em nível profissional — mas explicado de forma simples e acessível.  
+    Com esse conhecimento, você está pronto para trabalhar em equipe, contribuir em projetos reais e resolver qualquer problema no Git.
+</p>
+
+</section>
+</main>
+
+</body>
+</html>

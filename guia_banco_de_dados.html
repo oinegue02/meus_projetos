@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Banco de Dados</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Páginas do Eugênio Pereira da Silva</h1>
+</header>
+
+<aside class="menu">
+    <h2>📚 Navegação</h2>
+    <ul class="dropdown-menu">
+
+
+<li>
+            <a href="index.html">🏠 Página Inicial</a>
+        </li>
+
+
+        <li class="dropdown">
+            <span>🌐 Desenvolvimento Web ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_html.html">📄 HTML</a></li>
+                <li><a href="guia_css.html">🎨 CSS</a></li>
+                <li><a href="guia_javascrypt.html">⚡ JavaScript</a></li>
+                <li><a href="guia_programacao_web.html">🌍 Programação Web</a></li>
+                <li><a href="guia_gitHub.html">🐙 GitHub</a></li>
+                <li><a href="guia_git_avancado.html">🧠 Git Avançado</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <span>💻 Programação ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_logica.html">🧩 Lógica de Programação</a></li>
+                <li><a href="guia_banco_de_dados.html">🗄️ Banco de Dados</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <span>🖥️ Infraestrutura ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_hardware.html">🔧 Hardware</a></li>
+                <li><a href="guia_redes.html">🌐 Redes</a></li>
+                <li><a href="sistemas_operacionais.html">🪟 Sistemas Operacionais</a></li>
+                <li><a href="guia_seguranca.html">🔐 Segurança da Informação</a></li>
+            </ul>
+        </li>
+
+        
+
+    </ul>
+</aside>
+
+<main>
+<section class="conteudo">
+
+<h2>Guia de Banco de Dados para Iniciantes</h2>
+
+<p>
+    Banco de dados é uma forma organizada de armazenar informações para que possam ser consultadas,
+    alteradas e gerenciadas facilmente.  
+    Ele é usado em praticamente tudo: sites, aplicativos, empresas, escolas, redes sociais e sistemas bancários.
+</p>
+
+<hr>
+
+<h3>📌 O que é um Banco de Dados?</h3>
+
+<p>
+    É um conjunto organizado de dados.  
+    Pense nele como um “arquivo digital” muito mais poderoso que planilhas ou documentos.
+</p>
+
+<p>Exemplos de uso:</p>
+<ul>
+    <li>Cadastro de alunos</li>
+    <li>Produtos de uma loja</li>
+    <li>Usuários de um site</li>
+    <li>Mensagens de aplicativos</li>
+    <li>Histórico de compras</li>
+</ul>
+
+<hr>
+
+<h3>📌 Dados x Informações</h3>
+
+<p>
+    <strong>Dados</strong> são valores brutos.  
+    <strong>Informações</strong> são dados organizados e com significado.
+</p>
+
+<p>Exemplo:</p>
+<ul>
+    <li>“Maria, 17, 9.5” → dados</li>
+    <li>“Maria tem 17 anos e tirou nota 9.5” → informação</li>
+</ul>
+
+<hr>
+
+<h3>📌 O que é um SGBD?</h3>
+
+<p>
+    SGBD significa <strong>Sistema Gerenciador de Banco de Dados</strong>.  
+    É o software que cria, organiza e controla o banco de dados.
+</p>
+
+<p>Exemplos de SGBDs:</p>
+<ul>
+    <li>MySQL</li>
+    <li>PostgreSQL</li>
+    <li>SQL Server</li>
+    <li>Oracle</li>
+    <li>MongoDB</li>
+    <li>SQLite</li>
+</ul>
+
+<hr>
+
+<h3>📌 Tipos de Banco de Dados</h3>
+
+<h4>🔹 Relacionais (SQL)</h4>
+<p>
+    Organizam dados em tabelas (linhas e colunas).  
+    Usam a linguagem SQL.
+</p>
+
+<p>Exemplos:</p>
+<ul>
+    <li>MySQL</li>
+    <li>PostgreSQL</li>
+    <li>SQL Server</li>
+    <li>Oracle</li>
+</ul>
+
+<h4>🔹 Não-relacionais (NoSQL)</h4>
+<p>
+    Não usam tabelas.  
+    São mais flexíveis e usados em grandes sistemas.
+</p>
+
+<p>Tipos:</p>
+<ul>
+    <li>Documentos (MongoDB)</li>
+    <li>Chave-valor (Redis)</li>
+    <li>Grafos (Neo4j)</li>
+    <li>Colunas (Cassandra)</li>
+</ul>
+
+<hr>
+
+<h3>📌 Estrutura de um Banco Relacional</h3>
+
+<h4>🔹 Tabela</h4>
+<p>É como uma planilha.</p>
+
+<h4>🔹 Coluna</h4>
+<p>Define o tipo de dado (nome, idade, email…).</p>
+
+<h4>🔹 Linha (registro)</h4>
+<p>É um item completo da tabela.</p>
+
+<h4>🔹 Chave Primária (PRIMARY KEY)</h4>
+<p>Identifica cada registro de forma única.</p>
+
+<h4>🔹 Chave Estrangeira (FOREIGN KEY)</h4>
+<p>Relaciona tabelas entre si.</p>
+
+<hr>
+
+<h3>📌 O que é SQL?</h3>
+
+<p>
+    SQL significa <strong>Structured Query Language</strong>.  
+    É a linguagem usada para criar, consultar e modificar bancos de dados relacionais.
+</p>
+
+<hr>
+
+<h3>📌 Comandos SQL mais importantes (CRUD)</h3>
+
+<h4>🔹 CREATE – Criar tabela</h4>
+<pre>
+CREATE TABLE alunos (
+    id INT PRIMARY KEY,
+    nome VARCHAR(50),
+    idade INT
+);
+</pre>
+
+<h4>🔹 INSERT – Inserir dados</h4>
+<pre>
+INSERT INTO alunos (id, nome, idade)
+VALUES (1, 'Maria', 17);
+</pre>
+
+<h4>🔹 SELECT – Consultar dados</h4>
+<pre>
+SELECT * FROM alunos;
+</pre>
+
+<h4>🔹 UPDATE – Atualizar dados</h4>
+<pre>
+UPDATE alunos
+SET idade = 18
+WHERE id = 1;
+</pre>
+
+<h4>🔹 DELETE – Apagar dados</h4>
+<pre>
+DELETE FROM alunos
+WHERE id = 1;
+</pre>
+
+<hr>
+
+<h3>📌 Normalização (explicação simples)</h3>
+
+<p>
+    Normalizar é organizar o banco para evitar:
+</p>
+
+<ul>
+    <li>duplicação de dados</li>
+    <li>informações inconsistentes</li>
+    <li>erros de atualização</li>
+</ul>
+
+<p>
+    A ideia é dividir dados em tabelas menores e relacionadas.
+</p>
+
+<hr>
+
+<h3>📌 Banco de Dados na Nuvem</h3>
+
+<p>Hoje é comum usar bancos hospedados na internet:</p>
+
+<ul>
+    <li>Firebase</li>
+    <li>AWS RDS</li>
+    <li>Azure SQL</li>
+    <li>MongoDB Atlas</li>
+</ul>
+
+<p>
+    Vantagens: backup automático, alta disponibilidade, acesso remoto.
+</p>
+
+<hr>
+
+<h3>📌 Banco de Dados Antigos (mas importantes)</h3>
+
+<h4>🟤 dBase</h4>
+<p>Usado nos anos 80/90 em sistemas comerciais.</p>
+
+<h4>🟤 FoxPro</h4>
+<p>Popular em empresas antes do SQL moderno.</p>
+
+<h4>🟤 Microsoft Access</h4>
+<p>
+    Ainda usado em pequenas empresas.  
+    Banco simples baseado em arquivos.
+</p>
+
+<hr>
+
+<h3>📌 Exemplos de Aplicações Reais</h3>
+
+<ul>
+    <li>Instagram → armazena fotos, curtidas, comentários</li>
+    <li>Netflix → catálogo de filmes e histórico do usuário</li>
+    <li>Escolas → notas, alunos, professores</li>
+    <li>Mercado Livre → produtos, vendedores, compras</li>
+</ul>
+
+<hr>
+
+<p class="frase-final">
+    🗄️ Agora você tem uma base sólida sobre bancos de dados, SQL, NoSQL, tabelas, chaves e SGBDs.  
+    Esse conhecimento é fundamental para qualquer área da informática.
+</p>
+
+</section>
+</main>
+
+</body>
+</html>

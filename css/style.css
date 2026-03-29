@@ -1,0 +1,158 @@
+/* ===========================
+   ESTILO GERAL DO SITE
+   =========================== */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff; /* fundo geral */
+    display: flex;
+}
+
+/* ===========================
+   CABEÇALHO
+   =========================== */
+
+header {
+    width: 100%;
+    background: #4a90e2;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+}
+
+main {
+    margin-left: 280px;
+    margin-top: 120px;
+    padding: 20px;
+    width: calc(100% - 300px);
+}
+
+/* ===========================
+   MENU LATERAL (CLARO E DESTACADO)
+   =========================== */
+
+.menu {
+    width: 250px;
+    background: #fffdd0; /* fundo claro e diferente do fundo geral */
+    padding: 20px;
+    color: #333;
+    border-right: 2px solid #d0d0d0;
+    height: 100vh;
+    position: fixed;
+    top: 100px;
+    left: 0;
+    overflow-y: auto;
+}
+
+.menu h2 {
+    margin-bottom: 15px;
+    font-size: 20px;
+    color: #222;
+}
+
+/* Remove estilo padrão */
+.menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu a, .menu span {
+    color: #333;
+    text-decoration: none;
+    display: block;
+    padding: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.15s ease; /* suave, sem animação pulando */
+}
+
+/* Hover */
+.menu a:hover, .menu span:hover {
+    background: #e7e7e7;
+}
+
+/* ITEM ATIVO (página atual) */
+.menu .ativo {
+    background: #4a90e2;
+    color: white;
+    font-weight: bold;
+}
+
+/* Dropdown */
+.dropdown .submenu {
+    display: none;
+    margin-left: 15px;
+    background: #7f9b84;
+    border-left: 3px solid #bcbcbc;
+    padding-left: 10px;
+    border-radius: 5px;
+}
+
+/* Mostrar submenu ao passar o mouse */
+.dropdown:hover .submenu {
+    display: block;
+}
+
+/* ===========================
+   CONTEÚDO
+   =========================== */
+
+.conteudo {
+    background: rgb(240, 248, 255);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ccc;
+}
+
+.conteudo h2 {
+    margin-top: 0;
+}
+
+pre {
+    background: #eee;
+    padding: 10px;
+    border-radius: 5px;
+    overflow-x: auto;
+}
+
+.frase-final {
+    margin-top: 30px;
+    padding: 15px;
+    background: #e8f4ff;
+    border-left: 4px solid #4a90e2;
+    border-radius: 5px;
+}
+
+/* ===========================
+   RESPONSIVIDADE
+   =========================== */
+
+@media (max-width: 900px) {
+
+    body {
+        flex-direction: column;
+    }
+
+    .menu {
+        position: relative;
+        width: 100%;
+        height: auto;
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+        top: 0;
+    }
+
+    main {
+        margin-left: 0;
+        margin-top: 20px;
+        width: 100%;
+    }
+}

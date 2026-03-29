@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Programação Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Páginas do Eugênio Pereira da Silva</h1>
+</header>
+
+<aside class="menu">
+    <h2>📚 Navegação</h2>
+    <ul class="dropdown-menu">
+
+
+<li>
+            <a href="index.html">🏠 Página Inicial</a>
+        </li>
+
+
+        <li class="dropdown">
+            <span>🌐 Desenvolvimento Web ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_html.html">📄 HTML</a></li>
+                <li><a href="guia_css.html">🎨 CSS</a></li>
+                <li><a href="guia_javascrypt.html">⚡ JavaScript</a></li>
+                <li><a href="guia_programacao_web.html">🌍 Programação Web</a></li>
+                <li><a href="guia_gitHub.html">🐙 GitHub</a></li>
+                <li><a href="guia_git_avancado.html">🧠 Git Avançado</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <span>💻 Programação ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_logica.html">🧩 Lógica de Programação</a></li>
+                <li><a href="guia_banco_de_dados.html">🗄️ Banco de Dados</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <span>🖥️ Infraestrutura ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_hardware.html">🔧 Hardware</a></li>
+                <li><a href="guia_redes.html">🌐 Redes</a></li>
+                <li><a href="sistemas_operacionais.html">🪟 Sistemas Operacionais</a></li>
+                <li><a href="guia_seguranca.html">🔐 Segurança da Informação</a></li>
+            </ul>
+        </li>
+
+        
+
+    </ul>
+</aside>
+
+<main>
+<section class="conteudo">
+
+<h2>Guia Completo de Programação Web</h2>
+
+<p>
+    A Programação Web é a área responsável por criar sites, sistemas online, aplicativos web e praticamente tudo o que você usa na internet.
+    Este guia foi criado para ensinar os fundamentos essenciais de forma clara e organizada.
+</p>
+
+<hr>
+
+<h2>1. Introdução à Web</h2>
+
+<h3>🔹 Como a Web funciona</h3>
+<ul>
+    <li>O usuário acessa um site pelo navegador</li>
+    <li>O navegador envia uma requisição ao servidor</li>
+    <li>O servidor responde com arquivos (HTML, CSS, JS)</li>
+    <li>O navegador interpreta e exibe a página</li>
+</ul>
+
+<h3>🔹 Cliente x Servidor</h3>
+<p>
+    <strong>Cliente:</strong> navegador (Chrome, Firefox, Edge).  
+    <strong>Servidor:</strong> computador que guarda o site.
+</p>
+
+<h3>🔹 HTTP e HTTPS</h3>
+<p>
+    Protocolos usados para comunicação entre cliente e servidor.  
+    HTTPS é a versão segura.
+</p>
+
+<h3>🔹 Front-end x Back-end</h3>
+<ul>
+    <li><strong>Front-end:</strong> parte visual (HTML, CSS, JS)</li>
+    <li><strong>Back-end:</strong> lógica do servidor (PHP, Node.js, Python, Java)</li>
+</ul>
+
+<hr>
+
+<h2>2. HTML — Estrutura</h2>
+
+<p>
+    HTML é a estrutura da página.  
+    Ele organiza títulos, textos, imagens, links, listas e muito mais.
+</p>
+
+<h3>🔹 Estrutura básica</h3>
+<pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;Meu site&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Olá, mundo!&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</pre>
+
+<h3>🔹 Tags importantes</h3>
+<ul>
+    <li>&lt;h1&gt; a &lt;h6&gt; — títulos</li>
+    <li>&lt;p&gt; — parágrafos</li>
+    <li>&lt;a&gt; — links</li>
+    <li>&lt;img&gt; — imagens</li>
+    <li>&lt;ul&gt; e &lt;ol&gt; — listas</li>
+    <li>&lt;table&gt; — tabelas</li>
+    <li>&lt;form&gt; — formulários</li>
+</ul>
+
+<hr>
+
+<h2>3. CSS — Estilo</h2>
+
+<p>
+    CSS define cores, tamanhos, fontes, espaçamentos e o layout da página.
+</p>
+
+<h3>🔹 Como chamar um CSS externo</h3>
+<pre>
+&lt;link rel="stylesheet" href="css/style.css"&gt;
+</pre>
+
+<h3>🔹 Seletores</h3>
+<ul>
+    <li>tag → p { }</li>
+    <li>classe → .botao { }</li>
+    <li>id → #menu { }</li>
+</ul>
+
+<h3>🔹 Propriedades importantes</h3>
+<ul>
+    <li>color</li>
+    <li>background</li>
+    <li>margin</li>
+    <li>padding</li>
+    <li>border</li>
+    <li>font-size</li>
+</ul>
+
+<h3>🔹 Layout moderno</h3>
+<ul>
+    <li>Flexbox</li>
+    <li>Grid</li>
+    <li>Media Queries (responsividade)</li>
+</ul>
+
+<hr>
+
+<h2>4. JavaScript — Interatividade</h2>
+
+<p>
+    JavaScript dá vida à página: animações, botões, menus, validações e muito mais.
+</p>
+
+<h3>🔹 Como chamar um JS externo</h3>
+<pre>
+&lt;script src="js/script.js"&gt;&lt;/script&gt;
+</pre>
+
+<h3>🔹 Conceitos básicos</h3>
+<ul>
+    <li>Variáveis</li>
+    <li>Funções</li>
+    <li>Eventos</li>
+    <li>DOM (Document Object Model)</li>
+</ul>
+
+<h3>🔹 Exemplo simples</h3>
+<pre>
+// Altera o texto de um elemento
+document.getElementById("titulo").innerText = "Novo título";
+</pre>
+
+<hr>
+
+<h2>5. Lógica aplicada à Web</h2>
+
+<ul>
+    <li>Validação de formulários</li>
+    <li>Manipulação de listas</li>
+    <li>Criação de menus dinâmicos</li>
+    <li>Exibição de mensagens</li>
+</ul>
+
+<hr>
+
+<h2>6. Back-end (introdução)</h2>
+
+<p>
+    O back-end é responsável por processar dados, acessar bancos e enviar respostas ao front-end.
+</p>
+
+<h3>🔹 Conceitos importantes</h3>
+<ul>
+    <li>Servidor</li>
+    <li>API</li>
+    <li>JSON</li>
+    <li>Rotas</li>
+</ul>
+
+<h3>🔹 Exemplo de JSON</h3>
+<pre>
+{
+    "nome": "Maria",
+    "idade": 17
+}
+</pre>
+
+<hr>
+
+<h2>7. Banco de Dados aplicado à Web</h2>
+
+<p>
+    Sites usam bancos para armazenar informações como usuários, produtos e mensagens.
+</p>
+
+<h3>🔹 CRUD</h3>
+<ul>
+    <li>Create</li>
+    <li>Read</li>
+    <li>Update</li>
+    <li>Delete</li>
+</ul>
+
+<h3>🔹 Exemplo de SELECT</h3>
+<pre>
+SELECT * FROM usuarios;
+</pre>
+
+<hr>
+
+<h2>8. Segurança na Programação Web</h2>
+
+<ul>
+    <li>HTTPS</li>
+    <li>SQL Injection</li>
+    <li>XSS</li>
+    <li>CSRF</li>
+    <li>Senhas seguras</li>
+    <li>Validação no front-end e no back-end</li>
+</ul>
+
+<hr>
+
+<h2>9. Ferramentas do Programador Web</h2>
+
+<ul>
+    <li>VS Code</li>
+    <li>Git e GitHub</li>
+    <li>DevTools do navegador</li>
+    <li>Hospedagem gratuita (GitHub Pages, Netlify)</li>
+</ul>
+
+<hr>
+
+<h2>10. Projeto Final</h2>
+
+<p>Um mini-site completo contendo:</p>
+
+<ul>
+    <li>HTML estruturado</li>
+    <li>CSS responsivo</li>
+    <li>JavaScript interativo</li>
+    <li>Formulário validado</li>
+</ul>
+
+<hr>
+
+<p class="frase-final">
+    🌐 Com este guia, você tem uma visão completa da Programação Web — do básico ao intermediário.  
+    Agora você está pronto para criar seus próprios sites e evoluir para níveis mais avançados.
+</p>
+
+</section>
+</main>
+
+</body>
+</html>

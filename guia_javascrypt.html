@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia JavaScript</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Páginas do Eugênio Pereira da Silva</h1>
+</header>
+
+<aside class="menu">
+    <h2>📚 Navegação</h2>
+    <ul class="dropdown-menu">
+
+
+<li>
+            <a href="index.html">🏠 Página Inicial</a>
+        </li>
+
+
+        <li class="dropdown">
+            <span>🌐 Desenvolvimento Web ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_html.html">📄 HTML</a></li>
+                <li><a href="guia_css.html">🎨 CSS</a></li>
+                <li><a href="guia_javascrypt.html">⚡ JavaScript</a></li>
+                <li><a href="guia_programacao_web.html">🌍 Programação Web</a></li>
+                <li><a href="guia_gitHub.html">🐙 GitHub</a></li>
+                <li><a href="guia_git_avancado.html">🧠 Git Avançado</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <span>💻 Programação ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_logica.html">🧩 Lógica de Programação</a></li>
+                <li><a href="guia_banco_de_dados.html">🗄️ Banco de Dados</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <span>🖥️ Infraestrutura ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_hardware.html">🔧 Hardware</a></li>
+                <li><a href="guia_redes.html">🌐 Redes</a></li>
+                <li><a href="sistemas_operacionais.html">🪟 Sistemas Operacionais</a></li>
+                <li><a href="guia_seguranca.html">🔐 Segurança da Informação</a></li>
+            </ul>
+        </li>
+
+        
+
+    </ul>
+</aside>
+
+<main>
+    <section class="conteudo">
+        <h2>Guia JavaScript para Iniciantes</h2>
+
+        <p>
+            JavaScript é a linguagem que dá vida às páginas web.  
+            Enquanto o HTML cria a estrutura e o CSS define o visual, o JavaScript cria interatividade:
+            botões que funcionam, animações, cálculos, mensagens, validações e muito mais.
+        </p>
+
+        <hr>
+
+        <h3>📌 O que é JavaScript?</h3>
+
+        <p>
+            JavaScript é uma linguagem de programação usada principalmente dentro de páginas web.
+            Ele permite que a página “reaja” ao usuário.
+        </p>
+
+        <p>Exemplos do que o JavaScript pode fazer:</p>
+
+        <ul>
+            <li>Mostrar mensagens na tela</li>
+            <li>Fazer cálculos</li>
+            <li>Alterar textos e cores</li>
+            <li>Validar formulários</li>
+            <li>Fazer animações</li>
+            <li>Controlar menus e botões</li>
+        </ul>
+
+        <hr>
+
+        <h3>📌 Como criar um arquivo JavaScript</h3>
+
+        <p>
+            Crie uma pasta chamada <strong>js</strong> e dentro dela um arquivo chamado:
+        </p>
+
+        <pre>
+script.js
+        </pre>
+
+        <p>
+            Esse arquivo vai conter todo o código JavaScript da sua página.
+        </p>
+
+        <hr>
+
+        <h3>📌 Como chamar um arquivo JavaScript no HTML</h3>
+
+        <p>
+            O JavaScript é chamado usando a tag <strong>&lt;script&gt;</strong>.
+            O mais comum é colocar essa tag no final do &lt;body&gt;.
+        </p>
+
+        <pre>
+&lt;body&gt;
+
+    &lt;h1&gt;Minha página&lt;/h1&gt;
+
+    &lt;script src="js/script.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+        </pre>
+
+        <p>
+            Explicando:
+        </p>
+
+        <ul>
+            <li><strong>&lt;script&gt;</strong> → tag usada para carregar JavaScript</li>
+            <li><strong>src="js/script.js"</strong> → caminho até o arquivo</li>
+        </ul>
+
+        <p>
+            Colocar o script no final garante que o HTML já foi carregado antes do JavaScript ser executado.
+        </p>
+
+        <hr>
+
+        <h3>📌 Como escrever JavaScript</h3>
+
+        <p>
+            O JavaScript é escrito dentro do arquivo <strong>.js</strong> usando comandos.
+        </p>
+
+        <h4>🔹 Exemplo 1: Mostrar uma mensagem</h4>
+
+        <pre>
+// Isso mostra uma mensagem na tela
+alert("Olá! Seja bem-vindo ao JavaScript!");
+        </pre>
+
+        <h4>🔹 Exemplo 2: Escrever no console</h4>
+
+        <pre>
+console.log("Mensagem no console");
+        </pre>
+
+        <p>
+            O console é uma ferramenta do navegador usada para testes e depuração.
+        </p>
+
+        <hr>
+
+        <h3>📌 Variáveis</h3>
+
+        <p>
+            Variáveis são “caixinhas” onde guardamos informações.
+        </p>
+
+        <pre>
+let nome = "Eugênio";
+let idade = 25;
+        </pre>
+
+        <p>
+            Tipos comuns:
+        </p>
+
+        <ul>
+            <li><strong>String</strong> → textos ("Olá")</li>
+            <li><strong>Number</strong> → números (10, 3.14)</li>
+            <li><strong>Boolean</strong> → verdadeiro ou falso (true / false)</li>
+        </ul>
+
+        <hr>
+
+        <h3>📌 Funções</h3>
+
+        <p>
+            Funções são blocos de código que executam uma tarefa.
+        </p>
+
+        <pre>
+function saudacao() {
+    alert("Olá! Esta é uma função.");
+}
+
+saudacao(); // chama a função
+        </pre>
+
+        <hr>
+
+        <h3>📌 Manipulando o HTML com JavaScript</h3>
+
+        <p>
+            O JavaScript pode alterar elementos da página usando o DOM (Document Object Model).
+        </p>
+
+        <h4>🔹 Exemplo: mudar o texto de um elemento</h4>
+
+        <p>No HTML:</p>
+
+        <pre>
+&lt;p id="mensagem"&gt;Texto original&lt;/p&gt;
+        </pre>
+
+        <p>No JavaScript:</p>
+
+        <pre>
+document.getElementById("mensagem").innerText = "Texto alterado pelo JavaScript!";
+        </pre>
+
+        <hr>
+
+        <h3>📌 Eventos</h3>
+
+        <p>
+            Eventos são ações do usuário, como clicar, passar o mouse, digitar, etc.
+        </p>
+
+        <h4>🔹 Exemplo: clicar em um botão</h4>
+
+        <p>No HTML:</p>
+
+        <pre>
+&lt;button onclick="clicou()"&gt;Clique aqui&lt;/button&gt;
+        </pre>
+
+        <p>No JavaScript:</p>
+
+        <pre>
+function clicou() {
+    alert("Você clicou no botão!");
+}
+        </pre>
+
+        <hr>
+
+        <h3>📌 Exemplo completo</h3>
+
+        <p>HTML:</p>
+
+        <pre>
+&lt;h1 id="titulo"&gt;Título original&lt;/h1&gt;
+&lt;button onclick="mudarTitulo()"&gt;Mudar título&lt;/button&gt;
+
+&lt;script src="js/script.js"&gt;&lt;/script&gt;
+        </pre>
+
+        <p>JavaScript (script.js):</p>
+
+        <pre>
+function mudarTitulo() {
+    document.getElementById("titulo").innerText = "Título alterado com JavaScript!";
+}
+        </pre>
+
+        <hr>
+
+        <p class="frase-final">
+            🚀 Agora você já entende o básico do JavaScript e como ele dá vida às páginas.
+            Com prática, você vai conseguir criar interações cada vez mais avançadas.
+        </p>
+
+    </section>
+</main>
+
+</body>
+</html>

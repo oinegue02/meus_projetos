@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia GitHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Páginas do Eugênio Pereira da Silva</h1>
+</header>
+
+<aside class="menu">
+    <h2>📚 Navegação</h2>
+    <ul class="dropdown-menu">
+
+
+<li>
+            <a href="index.html">🏠 Página Inicial</a>
+        </li>
+
+
+        <li class="dropdown">
+            <span>🌐 Desenvolvimento Web ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_html.html">📄 HTML</a></li>
+                <li><a href="guia_css.html">🎨 CSS</a></li>
+                <li><a href="guia_javascrypt.html">⚡ JavaScript</a></li>
+                <li><a href="guia_programacao_web.html">🌍 Programação Web</a></li>
+                <li><a href="guia_gitHub.html">🐙 GitHub</a></li>
+                <li><a href="guia_git_avancado.html">🧠 Git Avançado</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <span>💻 Programação ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_logica.html">🧩 Lógica de Programação</a></li>
+                <li><a href="guia_banco_de_dados.html">🗄️ Banco de Dados</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <span>🖥️ Infraestrutura ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_hardware.html">🔧 Hardware</a></li>
+                <li><a href="guia_redes.html">🌐 Redes</a></li>
+                <li><a href="sistemas_operacionais.html">🪟 Sistemas Operacionais</a></li>
+                <li><a href="guia_seguranca.html">🔐 Segurança da Informação</a></li>
+            </ul>
+        </li>
+
+        
+
+    </ul>
+</aside>
+
+<main>
+    <section class="conteudo">
+        <h2>Guia GitHub — Usando GitHub e GitHub Desktop</h2>
+
+        <p>
+            Este guia foi criado para quem está começando tanto em programação quanto no uso do Git e do GitHub.
+            A ideia é explicar tudo de forma simples, sem terminal, usando o aplicativo <strong>GitHub Desktop</strong>.
+        </p>
+
+        <hr>
+
+        <h3>📌 Diferença entre GitHub e GitHub Desktop</h3>
+
+        <h4>🔹 GitHub (site)</h4>
+        <p>
+            O <strong>GitHub</strong> é o site onde ficam guardados os seus projetos (repositórios).  
+            Lá você pode ver arquivos, histórico, mudanças, colaborar com outras pessoas, criar tarefas, etc.
+        </p>
+
+        <h4>🔹 GitHub Desktop (aplicativo)</h4>
+        <p>
+            O <strong>GitHub Desktop</strong> é um programa instalado no computador que permite usar o Git
+            sem digitar comandos.  
+            Com ele você:
+        </p>
+        <ul>
+            <li>Cria repositórios no seu computador</li>
+            <li>Envia arquivos para o GitHub (push)</li>
+            <li>Baixa atualizações do GitHub (pull)</li>
+            <li>Cria commits (salva versões do projeto)</li>
+            <li>Clona repositórios</li>
+            <li>Trabalha com branches (ramificações do código)</li>
+        </ul>
+
+        <hr>
+
+        <h3>📖 Termos importantes explicados de forma simples</h3>
+
+        <h4>🔹 Repositório</h4>
+        <p>
+            É como uma pasta de projeto “especial”, onde o Git guarda o histórico de tudo que foi feito.
+            Pode existir no seu computador (local) e no GitHub (online).
+        </p>
+
+        <h4>🔹 Commit</h4>
+        <p>
+            É como tirar uma “foto” do seu projeto em um momento.  
+            Você faz um commit quando quer salvar uma versão do que foi alterado, com uma mensagem explicando o que mudou.
+        </p>
+
+        <h4>🔹 Push</h4>
+        <p>
+            <strong>Push</strong> significa “empurrar” as mudanças do seu computador para o GitHub.  
+            Você faz commit no seu PC e depois faz push para enviar essas mudanças para o repositório online.
+        </p>
+
+        <h4>🔹 Pull</h4>
+        <p>
+            <strong>Pull</strong> significa “puxar” as mudanças do GitHub para o seu computador.  
+            Se alguém alterou o projeto online, você usa pull para atualizar sua cópia local.
+        </p>
+
+        <h4>🔹 Branch</h4>
+        <p>
+            Uma <strong>branch</strong> é uma “ramificação” do código.  
+            É como uma cópia do projeto onde você pode testar coisas novas sem mexer diretamente na versão principal (geralmente chamada <strong>main</strong> ou <strong>master</strong>).
+        </p>
+
+        <h4>🔹 Pull Request (PR)</h4>
+        <p>
+            Um <strong>Pull Request</strong> é um pedido para juntar as mudanças de uma branch em outra (por exemplo, da branch de teste para a main).  
+            É muito usado em trabalho em equipe: alguém faz mudanças em uma branch e abre um PR para que outro revise e aprove.
+        </p>
+
+        <h4>🔹 Issues</h4>
+        <p>
+            <strong>Issues</strong> são como “tarefas” ou “chamados” dentro do repositório.  
+            Podem ser:
+        </p>
+        <ul>
+            <li>Erros (bugs) a serem corrigidos</li>
+            <li>Melhorias a serem feitas</li>
+            <li>Ideias de novas funcionalidades</li>
+        </ul>
+
+        <hr>
+
+        <h3>🟦 Como usar o GitHub Desktop — Passo a passo</h3>
+
+        <h4>1️⃣ Instalar o GitHub Desktop</h4>
+        <p>Acesse: <strong>https://desktop.github.com</strong>, baixe, instale e faça login com sua conta do GitHub.</p>
+
+        <h4>2️⃣ Criar um repositório no computador</h4>
+        <ol>
+            <li>Abra o GitHub Desktop</li>
+            <li>Clique em <strong>File → New Repository</strong></li>
+            <li>Preencha:
+                <ul>
+                    <li><strong>Name:</strong> nome do projeto</li>
+                    <li><strong>Local Path:</strong> pasta onde o projeto ficará salvo</li>
+                </ul>
+            </li>
+            <li>Clique em <strong>Create Repository</strong></li>
+        </ol>
+
+        <h4>3️⃣ Publicar o repositório no GitHub</h4>
+        <ol>
+            <li>No GitHub Desktop, clique em <strong>Publish repository</strong></li>
+            <li>Escolha se será público ou privado</li>
+            <li>Clique em <strong>Publish Repository</strong></li>
+        </ol>
+
+        <h4>4️⃣ Adicionar arquivos ao projeto</h4>
+        <p>
+            Vá até a pasta do projeto no seu computador e coloque os arquivos (HTML, CSS, imagens, etc.).  
+            Volte ao GitHub Desktop: ele mostrará os arquivos novos ou alterados em <strong>Changes</strong>.
+        </p>
+
+        <h4>5️⃣ Fazer um commit</h4>
+        <ol>
+            <li>Veja os arquivos listados em <strong>Changes</strong></li>
+            <li>Em <strong>Summary</strong>, escreva uma mensagem explicando a mudança  
+                (ex.: <em>"Adicionando página inicial"</em>)</li>
+            <li>Clique em <strong>Commit to main</strong></li>
+        </ol>
+
+        <h4>6️⃣ Enviar as mudanças para o GitHub (push)</h4>
+        <p>
+            Depois do commit, clique em <strong>Push origin</strong>.  
+            Isso envia as mudanças do seu computador para o repositório online no GitHub.
+        </p>
+
+        <h4>7️⃣ Baixar mudanças do GitHub (pull)</h4>
+        <p>
+            Se alguém alterou o projeto no GitHub, você pode atualizar sua cópia local assim:
+        </p>
+        <ol>
+            <li>Clique em <strong>Fetch origin</strong></li>
+            <li>Se houver mudanças, clique em <strong>Pull origin</strong></li>
+        </ol>
+
+        <h4>8️⃣ Clonar um repositório existente</h4>
+        <ol>
+            <li>No GitHub Desktop, clique em <strong>File → Clone Repository</strong></li>
+            <li>Escolha um repositório seu ou cole a URL de um repositório do GitHub</li>
+            <li>Escolha a pasta onde será salvo</li>
+            <li>Clique em <strong>Clone</strong></li>
+        </ol>
+
+        <hr>
+
+        <h3>🟨 Depois do push: preciso fazer algo no GitHub online?</h3>
+
+        <p>
+            <strong>Se você está trabalhando sozinho</strong> e só quer guardar seu código no GitHub,
+            normalmente <strong>não precisa fazer mais nada</strong> no site depois do push.
+        </p>
+
+        <p>
+            Porém, em alguns casos você vai usar o GitHub online:
+        </p>
+        <ul>
+            <li><strong>Pull Request:</strong> quando quiser juntar mudanças de uma branch em outra e pedir revisão</li>
+            <li><strong>Issues:</strong> quando quiser registrar tarefas, bugs ou ideias</li>
+            <li><strong>Branches:</strong> para comparar, excluir ou gerenciar branches remotas</li>
+            <li><strong>Configurações:</strong> para adicionar colaboradores, mudar de público para privado, etc.</li>
+        </ul>
+
+        <p>
+            Em resumo: o <strong>GitHub Desktop</strong> cuida do envio e recebimento de arquivos.  
+            O <strong>GitHub (site)</strong> cuida da organização, colaboração e visualização do projeto.
+        </p>
+
+        <hr>
+
+        <p class="frase-final">
+            🚀 Com este guia, você já tem a base para começar a usar GitHub e GitHub Desktop
+            mesmo sendo iniciante. O resto vem com prática e curiosidade.
+        </p>
+
+    </section>
+</main>
+
+</body>
+</html>

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia HTML</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Páginas do Eugênio Pereira da Silva</h1>
+</header>
+
+<aside class="menu">
+    <h2>📚 Navegação</h2>
+    <ul class="dropdown-menu">
+
+
+<li>
+            <a href="index.html">🏠 Página Inicial</a>
+        </li>
+
+
+        <li class="dropdown">
+            <span>🌐 Desenvolvimento Web ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_html.html">📄 HTML</a></li>
+                <li><a href="guia_css.html">🎨 CSS</a></li>
+                <li><a href="guia_javascrypt.html">⚡ JavaScript</a></li>
+                <li><a href="guia_programacao_web.html">🌍 Programação Web</a></li>
+                <li><a href="guia_gitHub.html">🐙 GitHub</a></li>
+                <li><a href="guia_git_avancado.html">🧠 Git Avançado</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <span>💻 Programação ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_logica.html">🧩 Lógica de Programação</a></li>
+                <li><a href="guia_banco_de_dados.html">🗄️ Banco de Dados</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <span>🖥️ Infraestrutura ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_hardware.html">🔧 Hardware</a></li>
+                <li><a href="guia_redes.html">🌐 Redes</a></li>
+                <li><a href="sistemas_operacionais.html">🪟 Sistemas Operacionais</a></li>
+                <li><a href="guia_seguranca.html">🔐 Segurança da Informação</a></li>
+            </ul>
+        </li>
+
+        
+
+    </ul>
+</aside>
+
+<main>
+    <section class="conteudo">
+        <h2>Guia HTML para Iniciantes</h2>
+
+        <p>
+            HTML é a linguagem usada para criar a estrutura de páginas da web.
+            Pense no HTML como o “esqueleto” da página: ele organiza títulos, textos, imagens, links, listas e muito mais.
+        </p>
+
+        <hr>
+
+        <h3>📌 Estrutura básica de uma página HTML</h3>
+
+        <p>Uma página HTML simples costuma começar assim:</p>
+
+        <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-br"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Minha primeira página&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Olá, mundo!&lt;/h1&gt;
+    &lt;p&gt;Esta é a minha primeira página HTML.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+        </pre>
+
+        <p>A seguir, vamos explicar cada parte com calma.</p>
+
+        <hr>
+
+        <h3>🔹 &lt;!DOCTYPE html&gt;</h3>
+        <p>
+            Diz ao navegador que o documento é uma página HTML5 (versão moderna do HTML).
+            Sempre fica na primeira linha.
+        </p>
+
+        <h3>🔹 &lt;html&gt; ... &lt;/html&gt;</h3>
+        <p>
+            Marca o início e o fim do documento HTML.  
+            Tudo o que faz parte da página fica dentro dessa tag.
+        </p>
+        <p>
+            O atributo <strong>lang="pt-br"</strong> indica o idioma da página (português do Brasil).
+        </p>
+
+        <hr>
+
+        <h3>🔹 &lt;head&gt; ... &lt;/head&gt;</h3>
+        <p>
+            Contém informações sobre a página que não aparecem diretamente para o usuário:
+            título, codificação, links de estilos, scripts, etc.
+        </p>
+
+        <h4>🔸 &lt;meta charset="UTF-8"&gt;</h4>
+        <p>
+            Define o conjunto de caracteres.  
+            <strong>UTF-8</strong> permite usar acentos normalmente.
+        </p>
+
+        <h4>🔸 &lt;title&gt; ... &lt;/title&gt;</h4>
+        <p>
+            Define o título que aparece na aba do navegador.
+        </p>
+
+        <hr>
+
+        <h3>🔹 &lt;body&gt; ... &lt;/body&gt;</h3>
+        <p>
+            Tudo o que o usuário vê na página (textos, imagens, links, listas, etc.) fica dentro do &lt;body&gt;.
+        </p>
+
+        <hr>
+
+        <h3>📌 Tags de texto mais usadas</h3>
+
+        <h4>🔸 &lt;h1&gt; até &lt;h6&gt; — Títulos</h4>
+        <p>
+            Usadas para títulos e subtítulos.
+        </p>
+        <ul>
+            <li><strong>&lt;h1&gt;</strong> – título principal</li>
+            <li><strong>&lt;h2&gt;</strong> – subtítulo</li>
+            <li><strong>&lt;h3&gt;</strong> até <strong>&lt;h6&gt;</strong> – níveis menores de título</li>
+        </ul>
+        <pre>
+&lt;h1&gt;Título principal&lt;/h1&gt;
+&lt;h2&gt;Subtítulo&lt;/h2&gt;
+        </pre>
+
+        <h4>🔸 &lt;p&gt; — Parágrafo</h4>
+        <p>
+            Usada para blocos de texto.
+        </p>
+        <pre>
+&lt;p&gt;Este é um parágrafo de texto.&lt;/p&gt;
+        </pre>
+
+        <h4>🔸 &lt;br&gt; — Quebra de linha</h4>
+        <p>
+            Faz uma quebra de linha dentro de um parágrafo. Não tem fechamento.
+        </p>
+        <pre>
+&lt;p&gt;Linha 1&lt;br&gt;Linha 2&lt;/p&gt;
+        </pre>
+
+        <h4>🔸 &lt;strong&gt; e &lt;em&gt;</h4>
+        <p>
+            <strong>&lt;strong&gt;</strong> deixa o texto em negrito (e indica importância).  
+            <strong>&lt;em&gt;</strong> deixa o texto em itálico (e indica ênfase).
+        </p>
+        <pre>
+&lt;p&gt;Texto &lt;strong&gt;importante&lt;/strong&gt; e &lt;em&gt;destacado&lt;/em&gt;.&lt;/p&gt;
+        </pre>
+
+        <hr>
+
+        <h3>📌 Links e imagens</h3>
+
+        <h4>🔸 &lt;a&gt; — Link</h4>
+        <p>
+            Cria um link. O atributo <strong>href</strong> indica o destino.
+        </p>
+        <pre>
+&lt;a href="https://www.google.com"&gt;Ir para o Google&lt;/a&gt;
+        </pre>
+
+        <h4>🔸 &lt;img&gt; — Imagem</h4>
+        <p>
+            Mostra uma imagem na página.
+        </p>
+        <ul>
+            <li><strong>src</strong> – caminho da imagem</li>
+            <li><strong>alt</strong> – texto alternativo</li>
+        </ul>
+        <pre>
+&lt;img src="imagem.jpg" alt="Descrição da imagem"&gt;
+        </pre>
+
+        <hr>
+
+        <h3>📌 Listas</h3>
+
+        <h4>🔸 &lt;ul&gt; e &lt;ol&gt; — Listas</h4>
+        <p>
+            <strong>&lt;ul&gt;</strong> – lista com marcadores (bolinhas).  
+            <strong>&lt;ol&gt;</strong> – lista numerada.  
+            Cada item usa <strong>&lt;li&gt;</strong>.
+        </p>
+        <pre>
+&lt;ul&gt;
+    &lt;li&gt;Item 1&lt;/li&gt;
+    &lt;li&gt;Item 2&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+    &lt;li&gt;Primeiro&lt;/li&gt;
+    &lt;li&gt;Segundo&lt;/li&gt;
+&lt;/ol&gt;
+        </pre>
+
+        <hr>
+
+        <h3>📌 Comentários em HTML</h3>
+        <p>
+            Comentários são anotações no código que não aparecem na página.
+        </p>
+        <pre>
+&lt;!-- Este é um comentário e não aparece na página --&gt;
+        </pre>
+
+        <hr>
+
+        <h3>🎨 Como chamar um arquivo CSS externo</h3>
+
+        <p>
+            Para usar um arquivo <strong>.css</strong> externo (por exemplo, <strong>style.css</strong> dentro da pasta <strong>css</strong>),
+            usamos a tag <strong>&lt;link&gt;</strong> dentro do &lt;head&gt;.
+        </p>
+
+        <pre>
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Minha página&lt;/title&gt;
+    &lt;link rel="stylesheet" href="css/style.css"&gt;
+&lt;/head&gt;
+        </pre>
+
+        <p>
+            Explicando:
+        </p>
+        <ul>
+            <li><strong>&lt;link&gt;</strong> – tag usada para “ligar” arquivos externos (como CSS)</li>
+            <li><strong>rel="stylesheet"</strong> – indica que o arquivo é uma folha de estilo (CSS)</li>
+            <li><strong>href="css/style.css"</strong> – caminho até o arquivo CSS</li>
+        </ul>
+
+        <p>
+            Assim, todo o estilo definido em <strong>css/style.css</strong> será aplicado à página HTML.
+        </p>
+
+        <hr>
+
+        <h3>⚙️ Como chamar um arquivo JavaScript externo</h3>
+
+        <p>
+            Para usar um arquivo <strong>.js</strong> externo (por exemplo, <strong>script.js</strong> dentro da pasta <strong>js</strong>),
+            usamos a tag <strong>&lt;script&gt;</strong>.
+        </p>
+
+        <p>O mais comum é colocar o script no final do &lt;body&gt;:</p>
+
+        <pre>
+&lt;body&gt;
+    &lt;h1&gt;Minha página&lt;/h1&gt;
+    &lt;p&gt;Conteúdo da página.&lt;/p&gt;
+
+    &lt;script src="js/script.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+        </pre>
+
+        <p>
+            Explicando:
+        </p>
+        <ul>
+            <li><strong>&lt;script&gt;</strong> – tag usada para carregar ou escrever código JavaScript</li>
+            <li><strong>src="js/script.js"</strong> – caminho até o arquivo JavaScript</li>
+        </ul>
+
+        <p>
+            Colocar o &lt;script&gt; no final do &lt;body&gt; é uma prática comum, porque garante que o HTML
+            já foi carregado antes do JavaScript ser executado.
+        </p>
+
+        <hr>
+
+        <p class="frase-final">
+            🚀 Com essa base, você já entende a estrutura de uma página HTML
+            e como conectar arquivos CSS e JavaScript externos.  
+            Isso já é o começo de qualquer site de verdade.
+        </p>
+
+    </section>
+</main>
+
+</body>
+</html>

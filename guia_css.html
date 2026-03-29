@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia CSS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Páginas do Eugênio Pereira da Silva</h1>
+</header>
+
+<aside class="menu">
+    <h2>📚 Navegação</h2>
+    <ul class="dropdown-menu">
+
+
+<li>
+            <a href="index.html">🏠 Página Inicial</a>
+        </li>
+
+
+        <li class="dropdown">
+            <span>🌐 Desenvolvimento Web ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_html.html">📄 HTML</a></li>
+                <li><a href="guia_css.html">🎨 CSS</a></li>
+                <li><a href="guia_javascrypt.html">⚡ JavaScript</a></li>
+                <li><a href="guia_programacao_web.html">🌍 Programação Web</a></li>
+                <li><a href="guia_gitHub.html">🐙 GitHub</a></li>
+                <li><a href="guia_git_avancado.html">🧠 Git Avançado</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <span>💻 Programação ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_logica.html">🧩 Lógica de Programação</a></li>
+                <li><a href="guia_banco_de_dados.html">🗄️ Banco de Dados</a></li>
+            </ul>
+        </li>
+
+        <li class="dropdown">
+            <span>🖥️ Infraestrutura ▾</span>
+            <ul class="submenu">
+                <li><a href="guia_hardware.html">🔧 Hardware</a></li>
+                <li><a href="guia_redes.html">🌐 Redes</a></li>
+                <li><a href="sistemas_operacionais.html">🪟 Sistemas Operacionais</a></li>
+                <li><a href="guia_seguranca.html">🔐 Segurança da Informação</a></li>
+            </ul>
+        </li>
+
+        
+
+    </ul>
+</aside>
+
+<main>
+    <section class="conteudo">
+        <h2>Guia CSS para Iniciantes</h2>
+
+        <p>
+            CSS significa <strong>Cascading Style Sheets</strong> (Folhas de Estilo em Cascata).  
+            Ele é responsável pela aparência da página: cores, tamanhos, fontes, espaçamentos, bordas, posições e muito mais.
+        </p>
+
+        <hr>
+
+        <h3>📌 O que é CSS?</h3>
+
+        <p>
+            Enquanto o HTML cria a estrutura da página (títulos, textos, imagens, listas...),  
+            o CSS define como essa estrutura vai parecer.
+        </p>
+
+        <p>Exemplo simples:</p>
+
+        <pre>
+HTML → &lt;p&gt;Olá&lt;/p&gt;
+CSS  → deixa esse texto azul, grande e centralizado
+        </pre>
+
+        <hr>
+
+        <h3>📌 Como criar um arquivo CSS</h3>
+
+        <p>
+            Crie uma pasta chamada <strong>css</strong> e dentro dela um arquivo chamado:
+        </p>
+
+        <pre>
+style.css
+        </pre>
+
+        <p>
+            Esse arquivo vai conter todas as regras de estilo da sua página.
+        </p>
+
+        <hr>
+
+        <h3>📌 Como chamar um arquivo CSS no HTML</h3>
+
+        <p>
+            Dentro da tag <strong>&lt;head&gt;</strong> do HTML, use:
+        </p>
+
+        <pre>
+&lt;link rel="stylesheet" href="css/style.css"&gt;
+        </pre>
+
+        <p>
+            Explicando:
+        </p>
+
+        <ul>
+            <li><strong>&lt;link&gt;</strong> → conecta arquivos externos</li>
+            <li><strong>rel="stylesheet"</strong> → indica que é um arquivo CSS</li>
+            <li><strong>href="css/style.css"</strong> → caminho até o arquivo</li>
+        </ul>
+
+        <hr>
+
+        <h3>📌 Como funciona o CSS?</h3>
+
+        <p>
+            O CSS funciona com <strong>seletores</strong>, que dizem qual parte do HTML será estilizada.
+        </p>
+
+        <pre>
+seletor {
+    propriedade: valor;
+}
+        </pre>
+
+        <p>Exemplo:</p>
+
+        <pre>
+p {
+    color: blue;
+    font-size: 20px;
+}
+        </pre>
+
+        <p>
+            Isso deixa todos os parágrafos <strong>azuis</strong> e com <strong>20px</strong>.
+        </p>
+
+        <hr>
+
+        <h3>📌 Tipos de seletores</h3>
+
+        <h4>🔹 Seletor por tag</h4>
+        <p>Aplica estilo a todas as tags iguais.</p>
+
+        <pre>
+h1 {
+    color: red;
+}
+        </pre>
+
+        <h4>🔹 Seletor por classe</h4>
+        <p>
+            Classes são usadas quando você quer aplicar estilos a vários elementos específicos.
+        </p>
+
+        <p>No HTML:</p>
+        <pre>
+&lt;p class="destaque"&gt;Texto importante&lt;/p&gt;
+        </pre>
+
+        <p>No CSS:</p>
+        <pre>
+.destaque {
+    color: green;
+    font-weight: bold;
+}
+        </pre>
+
+        <h4>🔹 Seletor por id</h4>
+        <p>
+            IDs são únicos. Só devem ser usados uma vez por página.
+        </p>
+
+        <p>No HTML:</p>
+        <pre>
+&lt;h1 id="titulo-principal"&gt;Bem-vindo&lt;/h1&gt;
+        </pre>
+
+        <p>No CSS:</p>
+        <pre>
+#titulo-principal {
+    text-align: center;
+    color: purple;
+}
+        </pre>
+
+        <hr>
+
+        <h3>📌 Cores no CSS</h3>
+
+        <p>Existem várias formas de definir cores:</p>
+
+        <ul>
+            <li>Nome da cor → <code>color: red;</code></li>
+            <li>Hexadecimal → <code>color: #ff0000;</code></li>
+            <li>RGB → <code>color: rgb(255, 0, 0);</code></li>
+            <li>RGBA (com transparência) → <code>color: rgba(255, 0, 0, 0.5);</code></li>
+        </ul>
+
+        <hr>
+
+        <h3>📌 Fontes e tamanhos</h3>
+
+        <pre>
+p {
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+}
+        </pre>
+
+        <ul>
+            <li><strong>font-size</strong> → tamanho da fonte</li>
+            <li><strong>font-family</strong> → tipo de fonte</li>
+        </ul>
+
+        <hr>
+
+        <h3>📌 Espaçamentos: margin e padding</h3>
+
+        <h4>🔹 margin</h4>
+        <p>Espaço para fora do elemento.</p>
+
+        <h4>🔹 padding</h4>
+        <p>Espaço para dentro do elemento.</p>
+
+        <pre>
+div {
+    margin: 20px;
+    padding: 10px;
+}
+        </pre>
+
+        <hr>
+
+        <h3>📌 Bordas</h3>
+
+        <pre>
+div {
+    border: 2px solid black;
+    border-radius: 10px;
+}
+        </pre>
+
+        <ul>
+            <li><strong>border</strong> → espessura, tipo e cor</li>
+            <li><strong>border-radius</strong> → deixa cantos arredondados</li>
+        </ul>
+
+        <hr>
+
+        <h3>📌 Centralizar elementos</h3>
+
+        <h4>Centralizar texto:</h4>
+        <pre>
+p {
+    text-align: center;
+}
+        </pre>
+
+        <h4>Centralizar blocos:</h4>
+        <pre>
+div {
+    width: 300px;
+    margin: 0 auto;
+}
+        </pre>
+
+        <hr>
+
+        <h3>📌 Exemplo completo de CSS</h3>
+
+        <pre>
+body {
+    background-color: #f0f0f0;
+    font-family: Arial;
+}
+
+h1 {
+    color: #003366;
+    text-align: center;
+}
+
+p {
+    font-size: 18px;
+    color: #333;
+}
+
+.caixa {
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    width: 400px;
+    border-radius: 10px;
+}
+        </pre>
+
+        <hr>
+
+        <p class="frase-final">
+            🎨 Agora você já entende como o CSS funciona e como ele transforma páginas simples
+            em páginas bonitas e organizadas.  
+            Com prática, você vai dominar estilos cada vez mais avançados.
+        </p>
+
+    </section>
+</main>
+
+</body>
+</html>
